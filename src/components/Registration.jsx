@@ -1,6 +1,7 @@
 import { useState } from 'react'
+import ShareButtons from './ShareButtons'
 
-function Registration({ t }) {
+function Registration({ t, onRegistered }) {
   const [form, setForm] = useState({ name: '', email: '', company: '' })
   const [errors, setErrors] = useState({})
   const [submitted, setSubmitted] = useState(false)
@@ -27,11 +28,12 @@ function Registration({ t }) {
     setErrors(newErrors)
     if (Object.keys(newErrors).length === 0) {
       setSubmitted(true)
+      onRegistered()
     }
   }
 
   return (
-    <section id="registration" className="section section-alt reveal">
+    <section id="registration" className="section section-dark reveal">
       <div className="container narrow">
         <h2>{t.title}</h2>
         {submitted ? (
@@ -75,6 +77,7 @@ function Registration({ t }) {
             </button>
           </form>
         )}
+        <ShareButtons t={t.share} />
       </div>
     </section>
   )

@@ -7,9 +7,13 @@ import Program from './components/Program'
 import Speakers from './components/Speakers'
 import Gallery from './components/Gallery'
 import FAQ from './components/FAQ'
+import Location from './components/Location'
 import Registration from './components/Registration'
 
 const htmlLang = { pt: 'pt-BR', en: 'en', es: 'es' }
+
+const SEAT_CAPACITY = 120
+const SEATS_LEFT_AT_START = 23
 
 function getInitialLanguage() {
   const saved = localStorage.getItem('lang')
@@ -20,6 +24,7 @@ function getInitialLanguage() {
 
 function App() {
   const [lang, setLang] = useState(getInitialLanguage)
+  const [seatsLeft, setSeatsLeft] = useState(SEATS_LEFT_AT_START)
   const t = translations[lang]
 
   useEffect(() => {
@@ -47,13 +52,17 @@ function App() {
   return (
     <>
       <LanguageSwitcher current={lang} onChange={setLang} label={t.languageLabel} />
-      <Hero t={t.hero} />
+      <Hero t={t.hero} seatsLeft={seatsLeft} capacity={SEAT_CAPACITY} />
       <About t={t.about} />
       <Program t={t.program} />
       <Speakers t={t.speakers} sessions={t.program.sessions} />
       <Gallery t={t.gallery} />
       <FAQ t={t.faq} />
-      <Registration t={t.registration} />
+      <Location t={t.location} />
+      <Registration
+        t={t.registration}
+        onRegistered={() => setSeatsLeft((n) => Math.max(0, n - 1))}
+      />
     </>
   )
 }

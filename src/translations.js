@@ -18,6 +18,11 @@ const translations = {
         seconds: 'Segundos',
         started: 'Evento Iniciado!',
       },
+      seats: {
+        one: 'Resta apenas {n} vaga',
+        other: 'Restam apenas {n} vagas',
+        soldOut: 'Vagas esgotadas',
+      },
     },
     about: {
       title: 'Sobre o evento',
@@ -109,6 +114,13 @@ const translations = {
         },
       ],
     },
+    location: {
+      title: 'Local',
+      address: 'Escritório EPAM, São Paulo',
+      note: 'Também é possível participar online pelo Microsoft Teams.',
+      openMap: 'Abrir no Google Maps',
+      mapTitle: 'Mapa do local do evento',
+    },
     registration: {
       title: 'Registro',
       name: 'Nome completo',
@@ -116,6 +128,10 @@ const translations = {
       company: 'Empresa',
       button: 'Registrar',
       success: 'Você está registrado!',
+      share: {
+        label: 'Compartilhe com sua equipe',
+        text: 'GPO AI Skills Day – 15 de abril de 2027. Venha aprender IA na prática!',
+      },
       errors: {
         name: 'Digite seu nome completo.',
         emailEmpty: 'Digite seu e-mail.',
@@ -143,6 +159,11 @@ const translations = {
         minutes: 'Minutes',
         seconds: 'Seconds',
         started: 'Event Started!',
+      },
+      seats: {
+        one: 'Only {n} spot left',
+        other: 'Only {n} spots left',
+        soldOut: 'Sold out',
       },
     },
     about: {
@@ -235,6 +256,13 @@ const translations = {
         },
       ],
     },
+    location: {
+      title: 'Venue',
+      address: 'EPAM Office, São Paulo',
+      note: 'You can also join online through Microsoft Teams.',
+      openMap: 'Open in Google Maps',
+      mapTitle: 'Event venue map',
+    },
     registration: {
       title: 'Register',
       name: 'Full Name',
@@ -242,6 +270,10 @@ const translations = {
       company: 'Company',
       button: 'Register',
       success: "You're registered!",
+      share: {
+        label: 'Share with your team',
+        text: 'GPO AI Skills Day – April 15, 2027. Come learn AI hands-on!',
+      },
       errors: {
         name: 'Please enter your full name.',
         emailEmpty: 'Please enter your email.',
@@ -269,6 +301,11 @@ const translations = {
         minutes: 'Minutos',
         seconds: 'Segundos',
         started: '¡Evento Iniciado!',
+      },
+      seats: {
+        one: 'Queda solo {n} cupo',
+        other: 'Quedan solo {n} cupos',
+        soldOut: 'Cupos agotados',
       },
     },
     about: {
@@ -361,6 +398,13 @@ const translations = {
         },
       ],
     },
+    location: {
+      title: 'Lugar',
+      address: 'Oficina EPAM, São Paulo',
+      note: 'También puedes participar online por Microsoft Teams.',
+      openMap: 'Abrir en Google Maps',
+      mapTitle: 'Mapa del lugar del evento',
+    },
     registration: {
       title: 'Registro',
       name: 'Nombre completo',
@@ -368,6 +412,10 @@ const translations = {
       company: 'Empresa',
       button: 'Registrarse',
       success: '¡Estás registrado!',
+      share: {
+        label: 'Comparte con tu equipo',
+        text: 'GPO AI Skills Day – 15 de abril de 2027. ¡Ven a aprender IA en la práctica!',
+      },
       errors: {
         name: 'Escribe tu nombre completo.',
         emailEmpty: 'Escribe tu correo electrónico.',

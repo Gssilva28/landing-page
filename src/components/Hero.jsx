@@ -1,6 +1,7 @@
 import Countdown from './Countdown'
+import SeatsBadge from './SeatsBadge'
 
-function Hero({ t }) {
+function Hero({ t, seatsLeft, capacity }) {
   const scrollToRegistration = () => {
     document.getElementById('registration').scrollIntoView({ behavior: 'smooth' })
   }
@@ -19,6 +20,7 @@ function Hero({ t }) {
           <span>{t.location}</span>
         </div>
         <Countdown t={t.countdown} />
+        <SeatsBadge t={t.seats} seatsLeft={seatsLeft} capacity={capacity} />
         <button className="btn" onClick={scrollToRegistration}>
           {t.button}
         </button>
