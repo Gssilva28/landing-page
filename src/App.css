@@ -590,6 +590,179 @@ p {
   box-shadow: 0 0 24px rgba(0, 245, 212, 0.35);
 }
 
+/* Gallery */
+.section-subtitle {
+  margin: -1rem 0 2rem;
+  text-align: center;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1.25rem;
+}
+
+.gallery-item {
+  position: relative;
+  display: block;
+  padding: 0;
+  overflow: hidden;
+  background: var(--card);
+  border: 1px solid rgba(123, 47, 247, 0.4);
+  border-radius: 12px;
+  cursor: pointer;
+  transition: transform 0.25s, box-shadow 0.25s;
+}
+
+.gallery-item:hover,
+.gallery-item:focus-visible {
+  transform: translateY(-4px);
+  box-shadow: 0 0 24px rgba(0, 245, 212, 0.4);
+  outline: none;
+}
+
+.gallery-item img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  transition: transform 0.4s;
+}
+
+.gallery-item:hover img {
+  transform: scale(1.06);
+}
+
+.gallery-caption {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 1.5rem 1rem 0.75rem;
+  font-size: 0.9rem;
+  text-align: left;
+  color: var(--text);
+  background: linear-gradient(transparent, rgba(10, 10, 26, 0.9));
+}
+
+/* Lightbox */
+.lightbox-content {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  width: 100%;
+  max-width: 1100px;
+}
+
+.lightbox-content figure {
+  flex: 1;
+  min-width: 0;
+  text-align: center;
+}
+
+.lightbox-content img {
+  display: block;
+  max-width: 100%;
+  max-height: 75vh;
+  margin: 0 auto;
+  object-fit: contain;
+  border: 1px solid var(--neon-purple);
+  border-radius: 12px;
+  box-shadow: 0 0 40px rgba(123, 47, 247, 0.5);
+}
+
+.lightbox-content figcaption {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  margin-top: 0.75rem;
+  color: var(--text);
+}
+
+.lightbox-count {
+  font-size: 0.85rem;
+  color: var(--neon-teal);
+}
+
+.lightbox .modal-close {
+  position: fixed;
+  top: 1rem;
+  right: 1rem;
+  background: rgba(10, 10, 26, 0.7);
+}
+
+.lightbox-nav {
+  flex-shrink: 0;
+  width: 44px;
+  height: 44px;
+  font-size: 2rem;
+  line-height: 1;
+  color: var(--text);
+  background: rgba(10, 10, 26, 0.7);
+  border: 1px solid var(--neon-purple);
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.lightbox-nav:hover,
+.lightbox-nav:focus-visible {
+  color: var(--neon-teal);
+  border-color: var(--neon-teal);
+  box-shadow: 0 0 12px rgba(0, 245, 212, 0.5);
+  outline: none;
+}
+
+/* Scroll animations */
+.reveal {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: none;
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(28px);
+  }
+}
+
+.reveal.visible .stagger > * {
+  animation: fade-up 0.6s ease backwards;
+}
+
+.reveal.visible .stagger > :nth-child(1) { animation-delay: 0.15s; }
+.reveal.visible .stagger > :nth-child(2) { animation-delay: 0.25s; }
+.reveal.visible .stagger > :nth-child(3) { animation-delay: 0.35s; }
+.reveal.visible .stagger > :nth-child(4) { animation-delay: 0.45s; }
+.reveal.visible .stagger > :nth-child(5) { animation-delay: 0.55s; }
+.reveal.visible .stagger > :nth-child(6) { animation-delay: 0.65s; }
+
+.hero-content {
+  animation: fade-up 0.9s ease both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal,
+  .reveal.visible {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  .reveal.visible .stagger > *,
+  .hero-content {
+    animation: none;
+  }
+}
+
 /* Responsive */
 @media (max-width: 992px) {
   .speakers-grid {
@@ -608,6 +781,20 @@ p {
 
   .speakers-grid {
     grid-template-columns: 1fr;
+  }
+
+  .lightbox-content {
+    flex-wrap: wrap;
+    gap: 0.75rem;
+  }
+
+  .lightbox-content figure {
+    flex-basis: 100%;
+    order: -1;
+  }
+
+  .lightbox-nav {
+    order: 1;
   }
 
   .countdown {

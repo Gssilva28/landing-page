@@ -1,6 +1,6 @@
 function About({ t }) {
   return (
-    <section className="section section-dark">
+    <section className="section section-dark reveal">
       <div className="container narrow">
         <h2>{t.title}</h2>
         {t.paragraphs.map((text) => (

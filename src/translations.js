@@ -69,6 +69,21 @@ const translations = {
         },
       ],
     },
+    gallery: {
+      title: 'Galeria',
+      subtitle: 'Momentos das edições anteriores',
+      close: 'Fechar',
+      prev: 'Foto anterior',
+      next: 'Próxima foto',
+      photos: [
+        'Abertura do evento em 2026',
+        'Workshop prático em grupo',
+        'Demonstração ao vivo no palco',
+        'Momento de networking',
+        'Painel de discussão com especialistas',
+        'Equipe reunida no encerramento',
+      ],
+    },
     faq: {
       title: 'Perguntas frequentes',
       list: [
@@ -180,6 +195,21 @@ const translations = {
         },
       ],
     },
+    gallery: {
+      title: 'Gallery',
+      subtitle: 'Moments from previous editions',
+      close: 'Close',
+      prev: 'Previous photo',
+      next: 'Next photo',
+      photos: [
+        'Event opening in 2026',
+        'Hands-on group workshop',
+        'Live demo on stage',
+        'Networking moment',
+        'Panel discussion with experts',
+        'Team together at the closing',
+      ],
+    },
     faq: {
       title: 'FAQ',
       list: [
@@ -289,6 +319,21 @@ const translations = {
           bio: 'Diseña rutas de aprendizaje para que todos avancen a su propio ritmo.',
           fullBio: 'Daniel diseña programas de capacitación para equipos de distintas áreas. Su foco es convertir contenido técnico en rutas de aprendizaje prácticas, que caben en la rutina de quien trabaja.',
         },
+      ],
+    },
+    gallery: {
+      title: 'Galería',
+      subtitle: 'Momentos de ediciones anteriores',
+      close: 'Cerrar',
+      prev: 'Foto anterior',
+      next: 'Foto siguiente',
+      photos: [
+        'Apertura del evento en 2026',
+        'Taller práctico en grupo',
+        'Demostración en vivo en el escenario',
+        'Momento de networking',
+        'Panel de discusión con expertos',
+        'Equipo reunido en el cierre',
       ],
     },
     faq: {

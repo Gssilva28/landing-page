@@ -31,7 +31,7 @@ function Registration({ t }) {
   }
 
   return (
-    <section id="registration" className="section section-dark">
+    <section id="registration" className="section section-alt reveal">
       <div className="container narrow">
         <h2>{t.title}</h2>
         {submitted ? (

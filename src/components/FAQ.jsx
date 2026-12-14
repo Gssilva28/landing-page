@@ -8,10 +8,10 @@ function FAQ({ t }) {
   }
 
   return (
-    <section className="section section-alt">
+    <section className="section section-dark reveal">
       <div className="container narrow">
         <h2>{t.title}</h2>
-        <div className="faq-list">
+        <div className="faq-list stagger">
           {t.list.map((item, index) => {
             const isOpen = openIndex === index
             return (

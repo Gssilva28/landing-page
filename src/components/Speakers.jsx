@@ -10,10 +10,10 @@ function Speakers({ t, sessions }) {
   const closeModal = useCallback(() => setSelected(null), [])
 
   return (
-    <section className="section section-dark">
+    <section className="section section-dark reveal">
       <div className="container">
         <h2>{t.title}</h2>
-        <div className="speakers-grid">
+        <div className="speakers-grid stagger">
           {t.list.map((speaker, index) => (
             <article key={speaker.name} className="speaker-card">
               <button
