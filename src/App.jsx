@@ -33,7 +33,7 @@ function App() {
       <Hero t={t.hero} />
       <About t={t.about} />
       <Program t={t.program} />
-      <Speakers t={t.speakers} />
+      <Speakers t={t.speakers} sessions={t.program.sessions} />
       <FAQ t={t.faq} />
       <Registration t={t.registration} />
     </>
